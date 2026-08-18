@@ -140,4 +140,4 @@ Cloud deployment
 
 **Kunal Dhanke**
 
-Computer Engineering | Full Stack Development | Cloud | AI & GenAI
+Computer Engineering | Full Stack Development | Cloud |DevOps | AI & GenAI
